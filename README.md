@@ -53,39 +53,6 @@ I enjoy building **scalable backend systems**, **data-driven applications**, and
 
 ---
 
-## 🏦 Professional Experience
-
-### 💼 Software Engineer – GTI | Groupe Attijariwafa Bank
-
-📅 **Oct 2024 – Feb 2025**
-
-#### 🔸 Recouvrement Module (Banking)
-
-* Microservices architecture optimization
-* Inter-service communication improvement
-* Business features for debt recovery tracking
-
-#### 🔸 Accounting & Financial Module
-
-* Advanced accounting system development
-* Automated accounting entries & OPCVM processing
-* Full traceability & audit system
-
-**Business Expertise:**
-Recouvrement • Banking Accounting • OPCVM • Financial Audit
-
----
-
-## 🎓 Education
-
-🎓 **Engineering Degree in Computer Science – Data Science**
-**ESPRIT – Tunis (2020–2023)**
-
-📘 **Preparatory Classes (Math–Physics)**
-IPEIN – Nabeul (2018–2020)
-
----
-
 ## 📊 Key Projects
 
 ### 🔹 Budget Coaching System (PFE – Banque Zitouna)
